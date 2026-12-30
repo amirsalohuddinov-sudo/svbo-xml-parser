@@ -1,0 +1,10 @@
+config.py
+.venv/
+__pycache__/
+.idea/
+logs/
+files/
+*.log
+*.csv
+*.pdf
+*.xml

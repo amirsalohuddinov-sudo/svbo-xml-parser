@@ -1,0 +1,8 @@
+DB_USER = ""
+DB_PASSWORD = ""
+DB_HOST = ""
+DB_PORT = 1521
+DB_SID = ""
+DB_SERVICE_NAME = ""
+
+FILES_PATH = "./files"
